@@ -1,0 +1,5 @@
+{
+  "name": "RHYCO generador ASSETS y TAIL",
+  "description": "Una herramienta interactiva para ayudar a los desarrolladores de videojuegos a construir prompts detallados para la generación de assets gráficos 2D (sprites, tiles, etc.) utilizando IA.",
+  "requestFramePermissions": []
+}
